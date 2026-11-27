@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270">
+<defs><linearGradient id="n" x1="0" x2="1"><stop offset="0" stop-color="#00f0ff"/><stop offset="1" stop-color="#ff2bd6"/></linearGradient>
+<style>.k{font:700 14px Consolas,monospace;fill:#00f0ff;letter-spacing:3px}.v{font:17px 'Segoe UI',Arial,sans-serif;fill:#e6e9ff}.h{font:12px Consolas,monospace;fill:#ff2bd6;letter-spacing:3px}
+.r{transform-origin:1000px 135px;animation:r 12s linear infinite}.r2{transform-origin:1000px 135px;animation:r 8s linear infinite reverse}@keyframes r{to{transform:rotate(360deg)}}
+.sw{transform-origin:1000px 135px;animation:r 3s linear infinite}.bl{animation:b 1.5s steps(1) infinite}@keyframes b{50%{opacity:0}}</style></defs>
+<rect x="2" y="2" width="1196" height="266" rx="6" fill="#06020f" stroke="url(#n)" stroke-width="2"/>
+<text x="40" y="34" class="h">▸ PLAYER_STATUS.EXE<tspan class="bl"> █</tspan></text><text x="40" y="70" class="k">CLASSE</text><text x="210" y="70" class="v">Cientista de Dados · Analista de Dados</text><text x="40" y="100" class="k">FORMAÇÃO</text><text x="210" y="100" class="v">Ciência de Dados · Unilasalle (2025)</text><text x="40" y="130" class="k">NÍVEL</text><text x="210" y="130" class="v">Intermediário em toda a stack ▸ evoluindo</text><text x="40" y="160" class="k">SUPERPODER</text><text x="210" y="160" class="v">Aprender processos rápido, na prática</text><text x="40" y="190" class="k">BACKGROUND</text><text x="210" y="190" class="v">Gestão de varejo · Design UX/UI · Arquivologia</text><text x="40" y="220" class="k">MISSÃO</text><text x="210" y="220" class="v">Transformar dados em decisões</text>
+<g fill="none" stroke="#00f0ff"><circle class="r" cx="1000" cy="135" r="95" stroke-dasharray="6 10" stroke-opacity=".6"/>
+<circle class="r2" cx="1000" cy="135" r="70" stroke="#ff2bd6" stroke-dasharray="40 14" stroke-opacity=".7"/><circle cx="1000" cy="135" r="45" stroke-opacity=".4"/>
+<line x1="900" y1="135" x2="1100" y2="135" stroke-opacity=".2"/><line x1="1000" y1="35" x2="1000" y2="235" stroke-opacity=".2"/></g>
+<path class="sw" d="M1000 135 L1000 40 A95 95 0 0 1 1067 67 Z" fill="#00f0ff" opacity=".18"/>
+<circle cx="1000" cy="135" r="5" fill="#39ff88"/><circle cx="1040" cy="90" r="3" fill="#ff2bd6"/><circle cx="955" cy="170" r="3" fill="#00f0ff"/>
+<text x="1000" y="255" text-anchor="middle" class="h">SCANNING SKILLS</text></svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="230" viewBox="0 0 560 230">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#39ff88"/><stop offset="1" stop-color="#00f0ff"/></linearGradient>
+<filter id="g"><feGaussianBlur stdDeviation="3" result="x"/><feMerge><feMergeNode in="x"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<style>.t{font:700 26px 'Segoe UI',Arial,sans-serif;fill:#fff}.d{font:15px 'Segoe UI',Arial,sans-serif;fill:#b9c3e6}.k{font:600 12px Consolas,monospace;fill:#39ff88;letter-spacing:1px}.h{font:11px Consolas,monospace;fill:#39ff88;opacity:.7;letter-spacing:2px}
+.bd{stroke-dasharray:1600;animation:dr 3s ease-out forwards}@keyframes dr{from{stroke-dashoffset:1600}to{stroke-dashoffset:0}}
+.p{animation:p 2s ease-in-out infinite}@keyframes p{50%{opacity:.2}}.sh{animation:sh 4s linear infinite}@keyframes sh{from{transform:translateX(-200px)}to{transform:translateX(760px)}}</style>
+<clipPath id="c"><path d="M20 4H544L556 16V214L540 226H16L4 214V20Z"/></clipPath></defs>
+<path d="M20 4H544L556 16V214L540 226H16L4 214V20Z" fill="#070313" fill-opacity=".95"/>
+<g clip-path="url(#c)"><rect class="sh" x="0" y="0" width="120" height="230" fill="#fff" opacity=".04" transform="skewX(-20)"/></g>
+<path class="bd" d="M20 4H544L556 16V214L540 226H16L4 214V20Z" fill="none" stroke="url(#b)" stroke-width="2" filter="url(#g)"/>
+<text class="h" x="28" y="34">SECURITY · DESKTOP</text><circle class="p" cx="526" cy="30" r="5" fill="#39ff88"/>
+<text x="28" y="76" class="t">🔐 DataAdminPro</text>
+<text x="28" y="110" class="d">Painel administrativo com senhas PBKDF2,</text><text x="28" y="134" class="d">bloqueio contra força bruta, papéis e</text><text x="28" y="158" class="d">trilha de auditoria completa.</text>
+<text x="28" y="200" class="k">JAVA 21 · SWING · JDBC · JUNIT 5 · MAVEN</text></svg>

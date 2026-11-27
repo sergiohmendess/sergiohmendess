@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24"><defs><linearGradient id="n" x1="0" x2="1"><stop offset="0" stop-color="#00f0ff" stop-opacity="0"/><stop offset=".5" stop-color="#ff2bd6"/><stop offset="1" stop-color="#00f0ff" stop-opacity="0"/></linearGradient>
+<style>.m{animation:m 3s ease-in-out infinite alternate}@keyframes m{from{transform:translateX(0)}to{transform:translateX(1100px)}}</style></defs>
+<rect y="11" width="1200" height="2" fill="url(#n)"/><rect class="m" x="40" y="8" width="60" height="8" rx="4" fill="#00f0ff" opacity=".8"/></svg>
