@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="560" height="230" viewBox="0 0 560 230">
-<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00f0ff"/><stop offset="1" stop-color="#7b5cff"/></linearGradient>
-<filter id="g"><feGaussianBlur stdDeviation="3" result="x"/><feMerge><feMergeNode in="x"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-<style>.t{font:700 26px 'Segoe UI',Arial,sans-serif;fill:#fff}.d{font:15px 'Segoe UI',Arial,sans-serif;fill:#b9c3e6}.k{font:600 12px Consolas,monospace;fill:#00f0ff;letter-spacing:1px}.h{font:11px Consolas,monospace;fill:#00f0ff;opacity:.7;letter-spacing:2px}
-.bd{stroke-dasharray:1600;animation:dr 3s ease-out forwards}@keyframes dr{from{stroke-dashoffset:1600}to{stroke-dashoffset:0}}
-.p{animation:p 2s ease-in-out infinite}@keyframes p{50%{opacity:.2}}.sh{animation:sh 4s linear infinite}@keyframes sh{from{transform:translateX(-200px)}to{transform:translateX(760px)}}</style>
+<defs><filter id="g"><feGaussianBlur stdDeviation="2.5" result="x"/><feMerge><feMergeNode in="x"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="gr" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#00ff41" stroke-opacity=".06"/></pattern>
+<style>.t{font:700 24px Consolas,'Courier New',monospace;fill:#e8ffe8}.d{font:15px 'Segoe UI',Arial,sans-serif;fill:#9fd8a9}.k{font:600 12px Consolas,monospace;fill:#00ff41;letter-spacing:1px}.h{font:11px Consolas,monospace;fill:#00ff41;opacity:.75;letter-spacing:2px}
+.bd{stroke-dasharray:1600;animation:dr 2.5s ease-out forwards}@keyframes dr{from{stroke-dashoffset:1600}to{stroke-dashoffset:0}}
+.p{animation:p 2s ease-in-out infinite}@keyframes p{50%{opacity:.2}}.sh{animation:sh 5s linear infinite}@keyframes sh{from{transform:translateY(-20px)}to{transform:translateY(250px)}}</style>
 <clipPath id="c"><path d="M20 4H544L556 16V214L540 226H16L4 214V20Z"/></clipPath></defs>
-<path d="M20 4H544L556 16V214L540 226H16L4 214V20Z" fill="#070313" fill-opacity=".95"/>
-<g clip-path="url(#c)"><rect class="sh" x="0" y="0" width="120" height="230" fill="#fff" opacity=".04" transform="skewX(-20)"/></g>
-<path class="bd" d="M20 4H544L556 16V214L540 226H16L4 214V20Z" fill="none" stroke="url(#b)" stroke-width="2" filter="url(#g)"/>
-<text class="h" x="28" y="34">DATA ENGINEERING · 463K REGISTROS</text><circle class="p" cx="526" cy="30" r="5" fill="#00f0ff"/>
-<text x="28" y="76" class="t">📊 Eleições 2024 · Data Warehouse</text>
-<text x="28" y="110" class="d">Pipeline ETL do TSE → Star Schema no</text><text x="28" y="134" class="d">PostgreSQL → API REST → Power BI,</text><text x="28" y="158" class="d">com checagens de qualidade de dados.</text>
+<path d="M20 4H544L556 16V214L540 226H16L4 214V20Z" fill="#030a05"/>
+<g clip-path="url(#c)"><rect width="560" height="230" fill="url(#gr)"/><rect class="sh" x="0" y="0" width="560" height="2" fill="#00ff41" opacity=".25"/></g>
+<path class="bd" d="M20 4H544L556 16V214L540 226H16L4 214V20Z" fill="none" stroke="#00ff41" stroke-width="1.6" filter="url(#g)"/>
+<text class="h" x="28" y="34">[01] DATA ENGINEERING · 463K REGISTROS</text><circle class="p" cx="526" cy="30" r="4.5" fill="#00ff41"/>
+<text x="28" y="76" class="t">&gt; Eleições 2024 · DW</text>
+<text x="28" y="110" class="d">Pipeline ETL dos dados do TSE, Data</text><text x="28" y="134" class="d">Warehouse em Star Schema (PostgreSQL),</text><text x="28" y="158" class="d">API REST e dashboard em Power BI.</text>
 <text x="28" y="200" class="k">PYTHON · SQL · POSTGRESQL · FLASK · DOCKER</text></svg>
