@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Sérgio Mendes · Data Scientist"/>
+<img src="assets/header-v2.svg" width="100%" alt="Sérgio Mendes · Data Scientist"/>
 
 <a href="https://www.linkedin.com/in/sergio-mendes-21a80728a/"><img src="https://img.shields.io/badge/LinkedIn-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=00FF41" alt="LinkedIn"/></a>
 <a href="https://drive.google.com/drive/folders/15fnddkzmTV89Rj93DsWbR7CKKkZC_yg0?usp=sharing"><img src="https://img.shields.io/badge/Certificados-0D0D0D?style=for-the-badge&logo=googledrive&logoColor=00FF41" alt="Certificados"/></a>
@@ -8,7 +8,7 @@
 
 </div>
 
-<img src="assets/divider.svg" width="100%"/>
+<img src="assets/divider-v2.svg" width="100%"/>
 
 ```bash
 $ whoami
@@ -18,17 +18,17 @@ $ whoami
 > Foco em soluções aplicadas: pipelines, modelos e dashboards que geram resultado.
 ```
 
-<img src="assets/status.svg" width="100%" alt="Resumo profissional"/>
+<img src="assets/status-v2.svg" width="100%" alt="Resumo profissional"/>
 
-<img src="assets/divider.svg" width="100%"/>
+<img src="assets/divider-v2.svg" width="100%"/>
 
 ## `>_` PROJETOS EM DESTAQUE
 
 <p align="center">
-  <a href="https://github.com/sergiohmendess/projeto-eleicoes-2024-dw"><img src="assets/card-eleicoes.svg" width="49%" alt="Eleições 2024"/></a>
-  <a href="https://github.com/sergiohmendess/oraculo-btc"><img src="assets/card-oraculo.svg" width="49%" alt="Oráculo BTC"/></a>
-  <a href="https://github.com/sergiohmendess/SistemaAgendamento"><img src="assets/card-agenda.svg" width="49%" alt="Sistema de Agendamento"/></a>
-  <a href="https://github.com/sergiohmendess/LoginSystem"><img src="assets/card-dataadmin.svg" width="49%" alt="DataAdminPro"/></a>
+  <a href="https://github.com/sergiohmendess/projeto-eleicoes-2024-dw"><img src="assets/card-eleicoes-v2.svg" width="49%" alt="Eleições 2024"/></a>
+  <a href="https://github.com/sergiohmendess/oraculo-btc"><img src="assets/card-oraculo-v2.svg" width="49%" alt="Oráculo BTC"/></a>
+  <a href="https://github.com/sergiohmendess/SistemaAgendamento"><img src="assets/card-agenda-v2.svg" width="49%" alt="Sistema de Agendamento"/></a>
+  <a href="https://github.com/sergiohmendess/LoginSystem"><img src="assets/card-dataadmin-v2.svg" width="49%" alt="DataAdminPro"/></a>
 </p>
 
 <details>
@@ -45,7 +45,7 @@ $ whoami
 
 </details>
 
-<img src="assets/divider.svg" width="100%"/>
+<img src="assets/divider-v2.svg" width="100%"/>
 
 ## `>_` STACK TÉCNICA
 
@@ -87,7 +87,7 @@ $ whoami
 
 </div>
 
-<img src="assets/divider.svg" width="100%"/>
+<img src="assets/divider-v2.svg" width="100%"/>
 
 ## `>_` CERTIFICAÇÕES · 2025–2026
 
@@ -103,7 +103,7 @@ $ whoami
 
 <div align="center">
 
-<img src="assets/divider.svg" width="100%"/>
+<img src="assets/divider-v2.svg" width="100%"/>
 
 <sub><code>// EOF · aprendizado contínuo</code></sub>
 
